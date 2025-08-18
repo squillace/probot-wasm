@@ -12,7 +12,7 @@
       "component": "${workspaceFolder}/dist/probot-example.wasm",
       "stopOnEntry": false,
       "trace": true,
-      ""
+      "preLaunchTask": "Build WebAssembly"
     }
   ]
 }
